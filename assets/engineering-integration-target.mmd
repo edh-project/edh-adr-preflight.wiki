@@ -1,0 +1,10 @@
+flowchart TD
+ A["Engineering teams / requirements"] --> B["ADR preflight"]
+ B --> C["Versioned execution specification"]
+ C --> D["MCP admission and provider interface"]
+ D --> E["Authorized agents / existing CI/CD"]
+ E --> F["AWS / GCP delivery targets"]
+ B -.-> O["Observer: correlated evidence"]
+ D -.-> O
+ E -.-> O
+ F -.-> O

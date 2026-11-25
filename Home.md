@@ -1,4 +1,26 @@
-Welcome to the edh-adr-preflight wiki!
+# EDH ADR Preflight — engineering research
+
+## Engineering Background & Demonstrated Capabilities
+
+This research initiative builds on practical engineering work in agentic software delivery, platform architecture, contract-driven integration, execution governance, and evidence-driven observability. Its purpose is to translate architectural intent into bounded, measurable engineering outcomes, while preserving existing organizational systems and execution authority.
+
+| Engineering capability | Demonstrated evidence | Evidence status |
+|---|---|---|
+| Architecture governance | Deterministic ADR preflight and model-assisted review interface | Fixture validated; live inference evaluation pending |
+| Platform decomposition | Contract-first extraction with 208/208 source regression checks | Historical acceptance |
+| Component independence | 125/125 standalone observer tests; clean-checkout build and lint | Historical acceptance |
+| Contract engineering | Versioned schemas, pinned dependencies and explicit authority boundaries | Historical contract validation |
+| Execution governance | Local MCP protocol reference with bounded admission and receipt checks | 13/13 tests; hosted CI PASS |
+| Security engineering | 14/14 isolated HTTP/MCP checks, including authorization and negative paths | Historical scoped acceptance; not production assurance |
+| Observability | Correlated events, provenance and observer/runtime separation | Implemented components; attribution refinements pending |
+| Engineering strategy | Eight structured research directions and explicit readiness gates | Research register |
+| Enterprise integration | Incremental adoption and provider interoperability framework | Proposed; organizational validation pending |
+
+![Engineering capability and evidence map](https://raw.githubusercontent.com/wiki/edh-project/edh-adr-preflight/assets/engineering-capability-map.svg)
+
+The evidence distinguishes historical acceptance, current synthetic reference validation and future research. No production deployment, organization-wide adoption, or independent third-party assessment is implied.
+
+[Engineering evidence and development roadmap](https://github.com/edh-project/edh-adr-preflight/wiki/Engineering-Evidence-and-Development-Roadmap) · [Eight research directions](https://github.com/edh-project/edh-adr-preflight/wiki/A-SDLC-Research-Portfolio)
 
 ## EDH ADR Preflight — research and integration
 

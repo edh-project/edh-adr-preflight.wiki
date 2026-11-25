@@ -1,0 +1,8 @@
+flowchart TD
+ A["Coupled application: runtime, contracts, observer"] --> B["Freeze baseline and extract shared contracts"]
+ B --> C["Validate contracts and preserve source regression"]
+ C --> D["Independent component extraction"]
+ D --> E["Versioned contracts"]
+ E --> F["Observer: evidence projection"]
+ E --> G["Runtime: execution authority"]
+ F -. "No direct source dependency" .- G
