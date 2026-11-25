@@ -171,6 +171,10 @@ The December dates remain an intent, not an implementation commitment. For Exper
 
 [Experiment 002 — External Execution Governance Provider](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-External-Execution-Governance-Provider) explores a replaceable provider interface and synthetic contract tests. This is not a prerequisite for December prototyping and does not imply approval to use a particular provider. Any actual provider integration requires separate authorization, licensing and security review.
 
+## A-SDLC alignment and publication boundary
+
+[Experiment 003 — A-SDLC Organizational Alignment](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-003-A-SDLC-Organizational-Alignment) defines a generic reuse-first discovery and evaluation framework. Organization-specific evidence, findings, current/planned capability comparisons and integration decisions belong only in an approved access-controlled environment. The December window is conditional elaboration, not authorization to implement.
+
 ## Related research
 
 - [Current architectural design](https://github.com/edh-project/edh-adr-preflight/wiki/Architecture)

@@ -10,3 +10,6 @@
   - [Elaboration and Decision Gates](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-Elaboration-and-Decision-Gates)
   - [Hypothetical Team Integration Options](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-Team-Integration-Options)
   - [Success Criteria and Evidence Plan](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-Success-Criteria-and-Evidence)
+
+- [Experiment 003 — A-SDLC Organizational Alignment](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-003-A-SDLC-Organizational-Alignment)
+  - [Demonstration and Disclosure Boundaries](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-003-Demonstration-and-Disclosure-Boundaries)
