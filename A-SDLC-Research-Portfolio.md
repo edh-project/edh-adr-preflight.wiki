@@ -1,6 +1,6 @@
 # A-SDLC Research Portfolio — Living Research Directions Register
 
-**Status:** proposed research portfolio / unprioritized / documentation only
+**Status:** proposed research portfolio / unprioritized; R08 has a validated standalone reference implementation
 
 **Initial review:** 25 November 2026
 **Portfolio steward:** unassigned
@@ -12,7 +12,7 @@ Maintain a single evolving register of independent research directions beyond re
 
 Experiment 003 remains the framework for engineering alignment and knowledge/IP governance. The portfolio provides candidate questions for those workstreams. It does not establish a gap in any organization or authorize research using its internal information.
 
-## Initial research directions
+## Research directions
 
 The IDs are stable register identifiers, not experiment numbers, rankings or a delivery sequence. Each value proposition below is a hypothesis; no comparative assessment has yet been made. The interoperability topic is separated from harness engineering because cross-system compatibility and portability warrant an independent decision.
 
@@ -25,8 +25,9 @@ The IDs are stable register identifiers, not experiment numbers, rankings or a d
 | R05 | Verifiable Execution & Evidence Engineering | Explore linking intent, policy, approval, execution, verification and delivery evidence; reuse existing attestations and telemetry. | Improved control, accountability, reporting and diagnostic traceability. |
 | R06 | Empirical A-SDLC Productivity | Explore defensible baselines, matched workloads, quality, review effort, rework, latency, cost and operational impact. | Evidence of actual engineering value rather than activity or generated-code volume. |
 | R07 | Open Standards & Interoperability | Explore portable contracts, tool and agent interfaces, event/evidence conventions, compatibility and reuse across existing platforms. | Reduced integration friction and vendor lock-in; narrower replaceable boundaries. |
+| R08 | [Governed Agent Execution (EDH MCP)](https://github.com/edh-project/edh-mcp) | Explore capability discovery, deterministic admission, scoped authorization, bounded execution and receipt verification through a replaceable MCP provider interface. | Separate agent intent from execution authority; investigate controlled, model-independent execution and reproducible evidence. |
 
-No vendors, frameworks or tools are selected by this register. A detailed literature and alternatives review belongs to a later, separately scoped research activity.
+No vendors, frameworks or tools are selected for organizational adoption by this register. A detailed literature and alternatives review belongs to a later, separately scoped research activity.
 
 ## Current portfolio register
 
@@ -39,8 +40,19 @@ No vendors, frameworks or tools are selected by this register. A detailed litera
 | R05 | Unassessed | TBD | Unassigned | Candidate | Identify evidence correlation and reuse questions. |
 | R06 | Unassessed | TBD | Unassigned | Candidate | Define comparison and baseline requirements. |
 | R07 | Unassessed | TBD | Unassigned | Candidate | Identify relevant interface and interoperability questions. |
+| R08 | Unassessed | TBD | Unassigned | **Standalone PoC validated — v0.1.0** | Review [reference implementation](https://github.com/edh-project/edh-mcp), [architecture](https://github.com/edh-project/edh-mcp/blob/main/docs/overview.md) and [passing CI](https://github.com/edh-project/edh-mcp/actions/runs/45615956732); assess provider interoperability and organizational relevance. |
 
 All entries are intentionally unranked and unassigned. No actual organizational staffing, budget, access or owner commitment is assumed.
+
+## R08 — current technical readiness
+
+**25 November 2026 · Standalone synthetic PoC validated.** The [public EDH MCP reference](https://github.com/edh-project/edh-mcp) implements a real local MCP stdio server, deterministic default-deny admission, exact request/capability/resource binding, single-use expiring demo authorization, bounded fixture execution, receipt checking and explicit ambiguous-outcome handling. Thirteen local tests passed; [hosted GitHub Actions acceptance](https://github.com/edh-project/edh-mcp/actions/runs/45615956732) completed successfully at revision `7c34d994ee031fb31bb2d2f01dd9cd80a121ee92`.
+
+![Governed MCP reference architecture](https://raw.githubusercontent.com/edh-project/edh-mcp/7c34d994ee031fb31bb2d2f01dd9cd80a121ee92/docs/assets/architecture.svg)
+
+The demo uses synthetic data, a process-local grant and a fixed fixture, not a production authorization or execution service. No external provider, private implementation, real workload, durable authorization or enterprise integration is required or connected. The proposed provider interface preserves implementation independence. R08 is a distinct research direction with links to R03, R05 and R07; it does not replace them.
+
+**Research readiness is distinct from organizational readiness.** The reference can be reviewed and reproduced now. Organizational value, priority, ownership, provider compatibility and pilot authorization remain unassessed. Experiment 002 and Experiment 003 retain their separate readiness gates.
 
 ## Portfolio maintenance and prioritization
 
@@ -52,7 +64,7 @@ Suggested lifecycle: Candidate → Scoped → Active research → Evidence revie
 
 ![A-SDLC · LIVING RESEARCH PORTFOLIO: Organizational register · not a delivery roadmap](https://raw.githubusercontent.com/wiki/edh-project/edh-adr-preflight/assets/asdlc-research-portfolio.svg)
 
-*Visual overview. All seven tracks are candidates · value, priority and owners unassessed. The detailed Mermaid diagrams below retain the logical representation.*
+*Visual overview. R01–R07 remain candidates; R08 has a validated standalone PoC. Value, priority and owners remain unassessed. The detailed Mermaid diagrams below retain the logical representation.*
 
 ```mermaid
 flowchart TD
@@ -82,5 +94,6 @@ Portfolio reviews may happen during the existing elaboration window or when new 
 | Date | Change | Rationale |
 |---|---|---|
 | 25 November 2026 | Initial seven candidate directions; all value assessments, priorities and owners pending. | Organize future inquiry without presupposing organizational gaps, technology choice or implementation scope. |
+| 25 November 2026 | Added R08 — Governed Agent Execution (EDH MCP); standalone PoC validated. | Record a reproducible public reference and passing CI without implying organizational adoption or pilot readiness. |
 
 Use versioned updates to preserve decision history. Public register entries describe generic directions and approved non-identifying information only; organization-specific prioritization, evidence, identities and detailed conclusions remain in the appropriate approved environment.
