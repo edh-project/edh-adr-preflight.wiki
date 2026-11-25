@@ -11,5 +11,6 @@
   - [Hypothetical Team Integration Options](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-Team-Integration-Options)
   - [Success Criteria and Evidence Plan](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-Success-Criteria-and-Evidence)
 
-- [Experiment 003 — A-SDLC Organizational Alignment](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-003-A-SDLC-Organizational-Alignment)
-  - [Demonstration and Disclosure Boundaries](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-003-Demonstration-and-Disclosure-Boundaries)
+- [Experiment 003 — Integrated Engineering and Knowledge Governance Framework](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-003-Integrated-Engineering-and-Knowledge-Governance)
+  - [Track A — Engineering Alignment](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-003-A-SDLC-Organizational-Alignment)
+  - [Track B — Knowledge & IP Governance](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-003-Demonstration-and-Disclosure-Boundaries)
