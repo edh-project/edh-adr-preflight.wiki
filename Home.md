@@ -6,7 +6,7 @@
 
 [**Report a technical finding**](https://github.com/edh-project/edh-adr-preflight/issues/new/choose) — reproducible defects, evidence and documentation corrections.
 
-These are public channels. Please use synthetic or public information only. For a private conversation, arrange contact with the author through an existing direct channel; do not publish sensitive details.
+These are public channels. Please use synthetic or public information only. For reviewers already in contact with L B: L B has the author's direct contact details. For private communication, use your existing introduction or direct channel. No personal email address is published here; do not post sensitive details.
 
 ## Technical review invitation
 
