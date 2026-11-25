@@ -1,6 +1,8 @@
 ### Navigation
 
 - [Home](https://github.com/edh-project/edh-adr-preflight/wiki/Home)
+- [Technical review discussion](https://github.com/edh-project/edh-adr-preflight/discussions/3)
+- [Report a technical finding](https://github.com/edh-project/edh-adr-preflight/issues/new/choose)
 - [Technical Review & Acceptance Case](https://github.com/edh-project/edh-adr-preflight/wiki/Technical-Review-and-Acceptance-Case)
 - [Engineering Evidence & Development Roadmap](https://github.com/edh-project/edh-adr-preflight/wiki/Engineering-Evidence-and-Development-Roadmap)
 - [Architecture](https://github.com/edh-project/edh-adr-preflight/wiki/Architecture)

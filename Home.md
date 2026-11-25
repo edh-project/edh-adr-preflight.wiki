@@ -1,5 +1,13 @@
 # EDH ADR Preflight — engineering research
 
+## Feedback & Contact
+
+[**Join the technical review discussion**](https://github.com/edh-project/edh-adr-preflight/discussions/3) — architecture, research priorities, reuse and acceptance criteria.
+
+[**Report a technical finding**](https://github.com/edh-project/edh-adr-preflight/issues/new/choose) — reproducible defects, evidence and documentation corrections.
+
+These are public channels. Please use synthetic or public information only. For a private conversation, arrange contact with the author through an existing direct channel; do not publish sensitive details.
+
 ## Technical review invitation
 
 The current reference implementations and engineering evidence are intended to enable an architecture discussion, not to prescribe an enterprise solution. Some capabilities can be reproduced today; the integrated architecture and organizational adoption remain proposed.

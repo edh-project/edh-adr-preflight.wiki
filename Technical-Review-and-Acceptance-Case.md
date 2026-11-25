@@ -4,6 +4,14 @@
 
 **Last reviewed:** 25 November 2026
 
+## Feedback & Contact
+
+[**Join the technical review discussion**](https://github.com/edh-project/edh-adr-preflight/discussions/3) — architecture, research priorities, reuse and acceptance criteria.
+
+[**Report a technical finding**](https://github.com/edh-project/edh-adr-preflight/issues/new/choose) — reproducible defects, evidence and documentation corrections.
+
+These are public channels. Please use synthetic or public information only. For a private conversation, arrange contact with the author through an existing direct channel; do not publish sensitive details.
+
 ## An invitation to technical reviewers
 
 This repository is intended as a starting point for a substantive engineering discussion, rather than a finished platform proposal. The existing work demonstrates approaches to architectural governance, deterministic policy, execution authority, interoperability and evidence-based verification. Some components are independently runnable and tested; others are architectural hypotheses or research directions.
