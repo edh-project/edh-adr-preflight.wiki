@@ -1,6 +1,7 @@
 ### Navigation
 
 - [Home](https://github.com/edh-project/edh-adr-preflight/wiki/Home)
+- [Technical Review & Acceptance Case](https://github.com/edh-project/edh-adr-preflight/wiki/Technical-Review-and-Acceptance-Case)
 - [Engineering Evidence & Development Roadmap](https://github.com/edh-project/edh-adr-preflight/wiki/Engineering-Evidence-and-Development-Roadmap)
 - [Architecture](https://github.com/edh-project/edh-adr-preflight/wiki/Architecture)
 - [Phase 0 — Organizational and Technical Discovery](https://github.com/edh-project/edh-adr-preflight/wiki/Phase-0-Organizational-and-Technical-Discovery)

@@ -1,5 +1,11 @@
 # EDH ADR Preflight — engineering research
 
+## Technical review invitation
+
+The current reference implementations and engineering evidence are intended to enable an architecture discussion, not to prescribe an enterprise solution. Some capabilities can be reproduced today; the integrated architecture and organizational adoption remain proposed.
+
+**[Technical Review & Acceptance Case](https://github.com/edh-project/edh-adr-preflight/wiki/Technical-Review-and-Acceptance-Case)** explains what is implemented, what is still a hypothesis, which non-sensitive reviewer feedback would shape the next step, and how a bounded acceptance case could be agreed before integration. Reuse, adaptation, deferment and no change are all valid outcomes.
+
 ## Engineering Background & Demonstrated Capabilities
 
 This research initiative builds on practical engineering work in agentic software delivery, platform architecture, contract-driven integration, execution governance, and evidence-driven observability. Its purpose is to translate architectural intent into bounded, measurable engineering outcomes, while preserving existing organizational systems and execution authority.

@@ -71,6 +71,8 @@ flowchart TD
 
 This is a logical integration proposal. Existing IDP, CI/CD, identity and cloud delivery controls remain authoritative. Provider selection, workload access, policy, security and IP reviews precede any pilot. No actual AWS/GCP deployment or organizational adoption is claimed.
 
+For the proposed review-driven end-to-end case and feedback questions, see [Technical Review & Acceptance Case](https://github.com/edh-project/edh-adr-preflight/wiki/Technical-Review-and-Acceptance-Case).
+
 ## Engineering development roadmap
 
 The priorities below concern improving the public engineering evidence package, not prioritizing an organization's research budget or the eight research directions.

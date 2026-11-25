@@ -1,0 +1,11 @@
+flowchart TD
+ A["Existing evidence: ADR fixtures, contracts, MCP reference"] --> B["Reviewer feedback: objective, reuse, constraints"]
+ B --> C["Agree a bounded scenario and baseline"]
+ C --> D{"Scope, owner and acceptance agreed?"}
+ D -->|No| N["Continue generic synthetic research or defer"]
+ D -->|Yes| E["Implement smallest approved synthetic integration"]
+ E --> F["Run positive and negative acceptance cases"]
+ F --> G{"Evidence meets agreed gates?"}
+ G -->|Yes| H["Recommend separately approved next stage"]
+ G -->|No or inconclusive| I["Revise, defer or stop"]
+ I -.-> B
