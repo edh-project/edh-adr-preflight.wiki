@@ -7,3 +7,6 @@
 - [Mid-December 2026 — Integration Test Intent](https://github.com/edh-project/edh-adr-preflight/wiki/Mid-December-2026-Integration-Test-Intent)
 
 - [Experiment 002 — External Execution Governance Provider](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-External-Execution-Governance-Provider)
+  - [Elaboration and Decision Gates](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-Elaboration-and-Decision-Gates)
+  - [Hypothetical Team Integration Options](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-Team-Integration-Options)
+  - [Success Criteria and Evidence Plan](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-Success-Criteria-and-Evidence)

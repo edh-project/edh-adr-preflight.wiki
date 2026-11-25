@@ -10,3 +10,6 @@ Welcome to the edh-adr-preflight wiki!
 Research protocols and proposed integration plans are not claims of live model effectiveness or corporate deployment. The versioned source is [PR #2](https://github.com/edh-project/edh-adr-preflight/pull/2).
 
 - [Experiment 002 — External Execution Governance Provider](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-External-Execution-Governance-Provider)
+  - [Elaboration and Decision Gates](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-Elaboration-and-Decision-Gates)
+  - [Hypothetical Team Integration Options](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-Team-Integration-Options)
+  - [Success Criteria and Evidence Plan](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-002-Success-Criteria-and-Evidence)
