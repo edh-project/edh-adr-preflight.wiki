@@ -15,3 +15,5 @@
   - [Track A — Engineering Alignment](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-003-A-SDLC-Organizational-Alignment)
   - [Track B — Knowledge & IP Governance](https://github.com/edh-project/edh-adr-preflight/wiki/Experiment-003-Demonstration-and-Disclosure-Boundaries)
   - [Living A-SDLC Research Portfolio](https://github.com/edh-project/edh-adr-preflight/wiki/A-SDLC-Research-Portfolio)
+
+- [Project Engagement](https://github.com/edh-project/edh-adr-preflight/wiki/Project-Engagement)
