@@ -1,6 +1,6 @@
 # A-SDLC Research Portfolio — Living Research Directions Register
 
-**Status:** proposed research portfolio / unprioritized; R08 has a validated standalone reference implementation
+**Status:** proposed research portfolio / unprioritized; R08 has a validated standalone reference implementation; R09 has a locally tested implementation candidate
 
 **Initial review:** 25 November 2026
 **Portfolio steward:** unassigned
@@ -26,6 +26,7 @@ The IDs are stable register identifiers, not experiment numbers, rankings or a d
 | R06 | Empirical A-SDLC Productivity | Explore defensible baselines, matched workloads, quality, review effort, rework, latency, cost and operational impact. | Evidence of actual engineering value rather than activity or generated-code volume. |
 | R07 | Open Standards & Interoperability | Explore portable contracts, tool and agent interfaces, event/evidence conventions, compatibility and reuse across existing platforms. | Reduced integration friction and vendor lock-in; narrower replaceable boundaries. |
 | R08 | [Governed Agent Execution (EDH MCP)](https://github.com/edh-project/edh-mcp) | Explore capability discovery, deterministic admission, scoped authorization, bounded execution and receipt verification through a replaceable MCP provider interface. | Separate agent intent from execution authority; investigate controlled, model-independent execution and reproducible evidence. |
+| R09 | [Policy-Governed Cross-Boundary Evidence Publication](R09-Policy-Governed-Evidence-Publication) | Explore request-driven release of minimized engineering evidence across private/public repository boundaries without granting consumers private source access. | Reduce manual reporting and exposure risk; investigate reproducible, independently readable delivery evidence. |
 
 No vendors, frameworks or tools are selected for organizational adoption by this register. A detailed literature and alternatives review belongs to a later, separately scoped research activity.
 
@@ -41,6 +42,7 @@ No vendors, frameworks or tools are selected for organizational adoption by this
 | R06 | Unassessed | TBD | Unassigned | Candidate | Define comparison and baseline requirements. |
 | R07 | Unassessed | TBD | Unassigned | Candidate | Identify relevant interface and interoperability questions. |
 | R08 | Unassessed | TBD | Unassigned | **Standalone PoC validated — v0.1.0** | Review [reference implementation](https://github.com/edh-project/edh-mcp), [architecture](https://github.com/edh-project/edh-mcp/blob/main/docs/overview.md) and [passing CI](https://github.com/edh-project/edh-mcp/actions/runs/45615956732); assess provider interoperability and organizational relevance. |
+| R09 | Unassessed | TBD | Unassigned | **Implementation candidate — local tests passed** | Review [design and acceptance gates](R09-Policy-Governed-Evidence-Publication); verify controlled publication and independent readback. |
 
 All entries are intentionally unranked and unassigned. No actual organizational staffing, budget, access or owner commitment is assumed.
 
@@ -54,6 +56,12 @@ The demo uses synthetic data, a process-local grant and a fixed fixture, not a p
 
 **Research readiness is distinct from organizational readiness.** The reference can be reviewed and reproduced now. Organizational value, priority, ownership, provider compatibility and pilot authorization remain unassessed. Experiment 002 and Experiment 003 retain their separate readiness gates.
 
+## R09 — current technical readiness
+
+A locally tested candidate demonstrates policy-based daily aggregate projection, immutable release history and static report generation. The proposed public-request/private-processing pattern separates consumer intent from release authority. Cross-repository activation and independent public delivery remain unverified. See [R09 design, evidence and remaining gates](R09-Policy-Governed-Evidence-Publication).
+
+![Policy-governed cross-boundary publication](https://raw.githubusercontent.com/wiki/edh-project/edh-adr-preflight/assets/r09-evidence-publication.svg)
+
 ## Portfolio maintenance and prioritization
 
 For each direction, assess relevance to agreed objectives, demonstrated need, existing/planned alternatives, expected benefit, evidence confidence, feasibility, effort, operational burden, dependencies and security/IP constraints. Record a brief rationale and review date alongside changes to value, priority and ownership. Unknown evidence remains unknown; do not treat it as zero value or a confirmed gap.
@@ -64,7 +72,7 @@ Suggested lifecycle: Candidate → Scoped → Active research → Evidence revie
 
 ![A-SDLC · LIVING RESEARCH PORTFOLIO: Organizational register · not a delivery roadmap](https://raw.githubusercontent.com/wiki/edh-project/edh-adr-preflight/assets/asdlc-research-portfolio.svg)
 
-*Visual overview. R01–R07 remain candidates; R08 has a validated standalone PoC. Value, priority and owners remain unassessed. The detailed Mermaid diagrams below retain the logical representation.*
+*Visual overview. R01–R07 remain candidates; R08 has a validated standalone PoC; R09 has a locally tested candidate awaiting delivery verification. Value, priority and owners remain unassessed. The detailed Mermaid diagrams below retain the logical representation.*
 
 ```mermaid
 flowchart TD
@@ -95,5 +103,7 @@ Portfolio reviews may happen during the existing elaboration window or when new 
 |---|---|---|
 | 25 November 2026 | Initial seven candidate directions; all value assessments, priorities and owners pending. | Organize future inquiry without presupposing organizational gaps, technology choice or implementation scope. |
 | 25 November 2026 | Added R08 — Governed Agent Execution (EDH MCP); standalone PoC validated. | Record a reproducible public reference and passing CI without implying organizational adoption or pilot readiness. |
+
+| 26 November 2026 | Added R09 — Policy-Governed Cross-Boundary Evidence Publication; locally tested candidate. | Investigate controlled evidence disclosure and delivery independently of owner dashboard hosting. |
 
 Use versioned updates to preserve decision history. Public register entries describe generic directions and approved non-identifying information only; organization-specific prioritization, evidence, identities and detailed conclusions remain in the appropriate approved environment.
