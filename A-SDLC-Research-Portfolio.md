@@ -1,6 +1,6 @@
 # A-SDLC Research Portfolio — Living Research Directions Register
 
-**Status:** proposed research portfolio / unprioritized; R08 has a validated standalone reference implementation; R09 has a locally tested implementation candidate
+**Status:** proposed research portfolio / unprioritized; R08 has a validated standalone reference implementation; R09 has a locally tested implementation candidate; R10 is an exploratory research proposal
 
 **Initial review:** 25 November 2026
 **Portfolio steward:** unassigned
@@ -27,6 +27,7 @@ The IDs are stable register identifiers, not experiment numbers, rankings or a d
 | R07 | Open Standards & Interoperability | Explore portable contracts, tool and agent interfaces, event/evidence conventions, compatibility and reuse across existing platforms. | Reduced integration friction and vendor lock-in; narrower replaceable boundaries. |
 | R08 | [Governed Agent Execution (EDH MCP)](https://github.com/edh-project/edh-mcp) | Explore capability discovery, deterministic admission, scoped authorization, bounded execution and receipt verification through a replaceable MCP provider interface. | Separate agent intent from execution authority; investigate controlled, model-independent execution and reproducible evidence. |
 | R09 | [Policy-Governed Cross-Boundary Evidence Publication](R09-Policy-Governed-Evidence-Publication) | Explore request-driven release of minimized engineering evidence across private/public repository boundaries without granting consumers private source access. | Reduce manual reporting and exposure risk; investigate reproducible, independently readable delivery evidence. |
+| R10 | [Evidence Retrieval Reliability](Evidence-Retrieval-Reliability) | Explore the accessibility, reproducibility and integrity of evidence retrieval across LLM-assisted technical due diligence systems. | Investigate more reliable independent assessment and reproducible evidence discovery. |
 
 No vendors, frameworks or tools are selected for organizational adoption by this register. A detailed literature and alternatives review belongs to a later, separately scoped research activity.
 
@@ -43,6 +44,7 @@ No vendors, frameworks or tools are selected for organizational adoption by this
 | R07 | Unassessed | TBD | Unassigned | Candidate | Identify relevant interface and interoperability questions. |
 | R08 | Unassessed | TBD | Unassigned | **Standalone PoC validated — v0.1.0** | Review [reference implementation](https://github.com/edh-project/edh-mcp), [architecture](https://github.com/edh-project/edh-mcp/blob/main/docs/overview.md) and [passing CI](https://github.com/edh-project/edh-mcp/actions/runs/45615956732); assess provider interoperability and organizational relevance. |
 | R09 | Unassessed | TBD | Unassigned | **Implementation candidate — local tests passed** | Review [design and acceptance gates](R09-Policy-Governed-Evidence-Publication); verify controlled publication and independent readback. |
+| R10 | Unassessed | TBD | Unassigned | **Candidate — exploratory research proposal** | Review prior art, define research boundaries and establish independent controls. |
 
 All entries are intentionally unranked and unassigned. No actual organizational staffing, budget, access or owner commitment is assumed.
 
@@ -62,6 +64,31 @@ A locally tested candidate demonstrates policy-based daily aggregate projection,
 
 ![Policy-governed cross-boundary publication](https://raw.githubusercontent.com/wiki/edh-project/edh-adr-preflight/assets/r09-evidence-publication.svg)
 
+## R10 — research readiness
+
+**30 November 2026 · Exploratory research proposal.**
+
+This direction investigates evidence retrieval reliability
+in LLM-assisted technical due diligence, including the
+relationship between evidence accessibility, independent
+evaluation and research disclosure.
+
+The proposal builds on established research in information
+protection, reproducibility, preregistration, web-agent
+evaluation and benchmark contamination.
+
+![Evidence retrieval research](https://raw.githubusercontent.com/wiki/edh-project/edh-adr-preflight/assets/err/evidence-chain.svg)
+
+See [Evidence Retrieval Reliability](Evidence-Retrieval-Reliability)
+for the public research introduction and historical references.
+
+No experimental findings, causal conclusions, validated
+solution, commercial demand or implementation commitment
+are claimed. Detailed research materials remain outside
+the public portfolio.
+
+R10 complements R02, R04 and R05 without replacing them.
+
 ## Portfolio maintenance and prioritization
 
 For each direction, assess relevance to agreed objectives, demonstrated need, existing/planned alternatives, expected benefit, evidence confidence, feasibility, effort, operational burden, dependencies and security/IP constraints. Record a brief rationale and review date alongside changes to value, priority and ownership. Unknown evidence remains unknown; do not treat it as zero value or a confirmed gap.
@@ -70,9 +97,9 @@ Suggested priority vocabulary: **P0** immediate research needed for an approved 
 
 Suggested lifecycle: Candidate → Scoped → Active research → Evidence review → Retain / Reprioritize / Merge / Split / Defer / Retire. A retained direction may propose a distinct experiment charter; only an explicit readiness decision under Experiment 003 authorizes a separately scoped implementation.
 
-![A-SDLC · LIVING RESEARCH PORTFOLIO: Organizational register · not a delivery roadmap](https://raw.githubusercontent.com/wiki/edh-project/edh-adr-preflight/assets/asdlc-research-portfolio.svg)
+![A-SDLC · LIVING RESEARCH PORTFOLIO: Organizational register · not a delivery roadmap](https://raw.githubusercontent.com/wiki/edh-project/edh-adr-preflight/assets/asdlc-research-portfolio-r10.svg)
 
-*Visual overview. R01–R07 remain candidates; R08 has a validated standalone PoC; R09 has a locally tested candidate awaiting delivery verification. Value, priority and owners remain unassessed. The detailed Mermaid diagrams below retain the logical representation.*
+*Visual overview. R01–R07 remain candidates; R08 has a validated standalone PoC; R09 has a locally tested candidate awaiting delivery verification; R10 is an exploratory candidate. Value, priority and owners remain unassessed. The detailed Mermaid diagrams below retain the logical representation.*
 
 ```mermaid
 flowchart TD
@@ -103,9 +130,7 @@ Portfolio reviews may happen during the existing elaboration window or when new 
 |---|---|---|
 | 25 November 2026 | Initial seven candidate directions; all value assessments, priorities and owners pending. | Organize future inquiry without presupposing organizational gaps, technology choice or implementation scope. |
 | 25 November 2026 | Added R08 — Governed Agent Execution (EDH MCP); standalone PoC validated. | Record a reproducible public reference and passing CI without implying organizational adoption or pilot readiness. |
-
 | 26 November 2026 | Added R09 — Policy-Governed Cross-Boundary Evidence Publication; locally tested candidate. | Investigate controlled evidence disclosure and delivery independently of owner dashboard hosting. |
+| 30 November 2026 | Added R10 — Evidence Retrieval Reliability; exploratory proposal. | Record an independent research direction without disclosing experimental evidence or findings. |
 
 Use versioned updates to preserve decision history. Public register entries describe generic directions and approved non-identifying information only; organization-specific prioritization, evidence, identities and detailed conclusions remain in the appropriate approved environment.
-
-- [Evidence Retrieval Reliability in LLM-Assisted Technical Due Diligence](https://github.com/edh-project/edh-adr-preflight/wiki/Evidence-Retrieval-Reliability) — exploratory research proposal; no experimental findings disclosed.
