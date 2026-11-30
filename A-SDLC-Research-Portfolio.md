@@ -107,3 +107,5 @@ Portfolio reviews may happen during the existing elaboration window or when new 
 | 26 November 2026 | Added R09 — Policy-Governed Cross-Boundary Evidence Publication; locally tested candidate. | Investigate controlled evidence disclosure and delivery independently of owner dashboard hosting. |
 
 Use versioned updates to preserve decision history. Public register entries describe generic directions and approved non-identifying information only; organization-specific prioritization, evidence, identities and detailed conclusions remain in the appropriate approved environment.
+
+- [Evidence Retrieval Reliability in LLM-Assisted Technical Due Diligence](https://github.com/edh-project/edh-adr-preflight/wiki/Evidence-Retrieval-Reliability) — exploratory research proposal; no experimental findings disclosed.
